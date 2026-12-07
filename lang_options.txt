@@ -1,0 +1,2 @@
+lang/menu_options.csv: 'options/language' en='Language' zh='语\\t言'
+lang/menu.csv: 'profile/language' en='Language' zh='语\\t言'

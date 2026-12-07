@@ -1,0 +1,393 @@
+=== localization.blk (parsed) ===
+{
+  "ps4override": "lang/ps4_specific.csv",
+  "english_us": "English",
+  "default_audio": "English",
+  "default_lang": "English",
+  "locTable": [
+    {
+      "file": "lang/controls.csv"
+    },
+    {
+      "file": "lang/encyclopedia.csv"
+    },
+    {
+      "file": "lang/encyclopedia_planes_germany.csv"
+    },
+    {
+      "file": "lang/encyclopedia_planes_japan.csv"
+    },
+    {
+      "file": "lang/encyclopedia_planes_britain.csv"
+    },
+    {
+      "file": "lang/encyclopedia_planes_usa.csv"
+    },
+    {
+      "file": "lang/encyclopedia_planes_ussr.csv"
+    },
+    {
+      "file": "lang/encyclopedia_planes_china.csv"
+    },
+    {
+      "file": "lang/encyclopedia_tanks_ussr.csv"
+    },
+    {
+      "file": "lang/encyclopedia_tanks_germany.csv"
+    },
+    {
+      "file": "lang/encyclopedia_tips.csv"
+    },
+    {
+      "file": "lang/menu.csv"
+    },
+    {
+      "file": "lang/menu_chat.csv"
+    },
+    {
+      "file": "lang/menu_clan.csv"
+    },
+    {
+      "file": "lang/menu_events.csv"
+    },
+    {
+      "file": "lang/menu_debriefing.csv"
+    },
+    {
+      "file": "lang/menu_multiplayer.csv"
+    },
+    {
+      "file": "lang/menu_options.csv"
+    },
+    {
+      "file": "lang/missions_briefing.csv"
+    },
+    {
+      "file": "lang/missions_campaign.csv"
+    },
+    {
+      "file": "lang/missions_chapters.csv"
+    },
+    {
+      "file": "lang/missions_debriefings.csv"
+    },
+    {
+      "file": "lang/missions_dynamic.csv"
+    },
+    {
+      "file": "lang/missions_fails.csv"
+    },
+    {
+      "file": "lang/missions_hints.csv"
+    },
+    {
+      "file": "lang/missions_locations.csv"
+    },
+    {
+      "file": "lang/missions_objectives.csv"
+    },
+    {
+      "file": "lang/missions_pilots.csv"
+    },
+    {
+      "file": "lang/missions_single.csv"
+    },
+    {
+      "file": "lang/missions_training.csv"
+    },
+    {
+      "file": "lang/missions_tutorial.csv"
+    },
+    {
+      "file": "lang/missions_versus.csv"
+    },
+    {
+      "file": "lang/speech_coral_sea.csv"
+    },
+    {
+      "file": "lang/speech_guadalcanal.csv"
+    },
+    {
+      "file": "lang/speech_honolulu.csv"
+    },
+    {
+      "file": "lang/speech_midway.csv"
+    },
+    {
+      "file": "lang/speech_tutorial.csv"
+    },
+    {
+      "file": "lang/speech_video.csv"
+    },
+    {
+      "file": "lang/speech_wake_island.csv"
+    },
+    {
+      "file": "lang/shop.csv"
+    },
+    {
+      "file": "lang/ui.csv"
+    },
+    {
+      "file": "lang/units.csv"
+    },
+    {
+      "file": "lang/units_weaponry.csv"
+    },
+    {
+      "file": "lang/unlocks_achievements.csv"
+    },
+    {
+      "file": "lang/unlocks_challenges.csv"
+    },
+    {
+      "file": "lang/unlocks_conditions.csv"
+    },
+    {
+      "file": "lang/unlocks_decals.csv"
+    },
+    {
+      "file": "lang/unlocks_medals.csv"
+    },
+    {
+      "file": "lang/unlocks_skins.csv"
+    },
+    {
+      "file": "lang/unlocks_streaks.csv"
+    },
+    {
+      "file": "lang/benchmark.csv"
+    },
+    {
+      "file": "lang/units_modifications.csv"
+    },
+    {
+      "file": "lang/_common_languages.csv"
+    },
+    {
+      "file": "lang/_keyboard.csv"
+    },
+    {
+      "file": "lang/_missing.csv"
+    },
+    {
+      "file": "lang/_online.csv"
+    },
+    {
+      "file": "lang/_legal.csv"
+    },
+    {
+      "file": "lang/pc_UiMessages.csv"
+    }
+  ],
+  "locTableFull": [
+    {
+      "file": "lang/units.csv"
+    },
+    {
+      "file": "lang/_common_languages.csv"
+    }
+  ],
+  "full_translation": [
+    {
+      "lang": "English"
+    },
+    {
+      "lang": "Russian"
+    },
+    {
+      "lang": "French"
+    },
+    {
+      "lang": "Italian"
+    },
+    {
+      "lang": "German"
+    },
+    {
+      "lang": "Spanish"
+    },
+    {
+      "lang": "Japanese"
+    },
+    {
+      "lang": "Polish"
+    },
+    {
+      "lang": "Czech"
+    },
+    {
+      "lang": "Turkish"
+    },
+    {
+      "lang": "Vietnamese"
+    },
+    {
+      "ps4": [
+        {
+          "lang": "English"
+        },
+        {
+          "lang": "Russian"
+        },
+        {
+          "lang": "Polish"
+        },
+        {
+          "lang": "French"
+        },
+        {
+          "lang": "German"
+        },
+        {
+          "lang": "Italian"
+        },
+        {
+          "lang": "Spanish"
+        },
+        {
+          "lang": "Portuguese"
+        }
+      ]
+    }
+  ],
+  "video_translation": [
+    {
+      "lang": "English"
+    },
+    {
+      "lang": "Russian"
+    },
+    {
+      "lang": "French"
+    },
+    {
+      "lang": "Italian"
+    },
+    {
+      "lang": "German"
+    },
+    {
+      "lang": "Spanish"
+    },
+    {
+      "lang": "Japanese"
+    },
+    {
+      "ps4": [
+        {
+          "lang": "English"
+        },
+        {
+          "lang": "Russian"
+        },
+        {
+          "lang": "French"
+        },
+        {
+          "lang": "German"
+        },
+        {
+          "lang": "Italian"
+        },
+        {
+          "lang": "Spanish"
+        }
+      ]
+    }
+  ],
+  "text_translation": [
+    {
+      "lang": "English"
+    },
+    {
+      "lang": "Russian"
+    },
+    {
+      "lang": "French"
+    },
+    {
+      "lang": "Italian"
+    },
+    {
+      "lang": "German"
+    },
+    {
+      "lang": "Spanish"
+    },
+    {
+      "lang": "Polish"
+    },
+    {
+      "lang": "Czech"
+    },
+    {
+      "lang": "Turkish"
+    },
+    {
+      "lang": "Chinese"
+    },
+    {
+      "lang": "TChinese"
+    },
+    {
+      "lang": "HChinese"
+    },
+    {
+      "lang": "Japanese"
+    },
+    {
+      "lang": "Portuguese"
+    },
+    {
+      "lang": "Vietnamese"
+    },
+    {
+      "ps4": [
+        {
+          "lang": "English"
+        },
+        {
+          "lang": "Russian"
+        },
+        {
+          "lang": "French"
+        },
+        {
+          "lang": "German"
+        },
+        {
+          "lang": "Italian"
+        },
+        {
+          "lang": "Spanish"
+        },
+        {
+          "lang": "Portuguese"
+        },
+        {
+          "lang": "Polish"
+        }
+      ]
+    }
+  ],
+  "abbreviation_languages_table": {
+    "ps4": {
+      "en": "English",
+      "ru": "Russian",
+    
+
+=== benchmark.csv head ===
+"<ID|readonly|noverify>";"<English>";"<French>";"<Italian>";"<German>";"<Spanish>";"<Russian>";"<Polish>";"<Czech>";"<Turkish>";"<Chinese>";"<Japanese>";"<Portuguese>";"<Vietnamese>";"<TChinese>";"<HChinese>";"<Comments>";"<max_chars>"
+"title/bresults";"Benchmark results";"Résultats de référence";"Risultati del benchmark";"Benchmark-Ergebnisse";"Resultados de Prueba de Desempeño";"Результаты";"Wyniki benchmarku";"Výsledky testu výkonu";"Değerlendirme sonuçları";"基\t准\t测\t试\t结\t果";"ベンチマーク\t結果";"Resultado do benchmark";"Kết quả Benchmark";"基準測試結果";"基准测试结果";;
+"benchmark/avgfps";"Average FPS";"FPS moyen";"FPS medio";"Durchschnittliche FPS";"Promedio de FPS";"Средний FPS";"Średnia ilość klatek na sekundę (FP
+
+=== ui.csv head ===
+"<ID|readonly|noverify>";"<English>";"<French>";"<Italian>";"<German>";"<Spanish>";"<Russian>";"<Polish>";"<Czech>";"<Turkish>";"<Chinese>";"<Japanese>";"<Portuguese>";"<Vietnamese>";"<TChinese>";"<HChinese>";"<Comments>";"<max_chars>"
+"HUD_SCREENSHOT_LINK";"warthunder.com";"warthunder.com";"warthunder.com";"warthunder.com/de";"warthunder.com";"warthunder.ru";"warthunder.com/pl";"warthunder.com";"warthunder.com";"warthunder.com";"warthunder.com";"warthunder.com";"wt.gate.vn";"warthunder.com";"warthunder.com";;
+"HUD_STALL";;;;;;;;;;;;;;;;;
+"HUD_CRIT_ALT";"PULL UP!";"TIREZ!";"CABRA!";"HOCHZIEHEN!";"¡TIRA DEL ELEVADOR HACIA ARRIBA!";"ОПАСНАЯ ВЫСОТА!";"WZNOŚ SIĘ!";"Přitáhněte";"KENARA ÇEK!";"快\t拉\t起\t机\t头\t！";"上昇しろ！";"LEVANTE!";"BAY LÊN!";"快拉�
+
+=== _common_languages.csv head ===
+"<ID|readonly|noverify>";"<English>";"<French>";"<Italian>";"<German>";"<Spanish>";"<Russian>";"<Polish>";"<Czech>";"<Turkish>";"<Chinese>";"<Japanese>";"<Portuguese>";"<Vietnamese>";"<TChinese>";"<HChinese>";"<Comments>";"<max_chars>"
+"activityFeed/purchase_unit";"{player} has purchased {unitName} of {rank} rank ({country}).";"{player} a acheté {unitName} de {rank} ({country}).";"{player} ha acquistato {unitName} dell'era {rank} ({country}).";"{player} erwarb {unitName} des Rangs {rank} von ({country}).";"{player} ha comprado {unitName} de era {rank} ({country}).";"{player} приобрёл {unitName}, {rank} ранга ({country}).";"{player} kupił {unitName} z {rank} ery ({country}).";"{player} has purchased {unitName} of {rank} rank ({country}).";"{player} has purchased {unitName} o

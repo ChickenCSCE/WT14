@@ -1,0 +1,25 @@
+top-level keys: ['ps4override', 'english_us', 'default_audio', 'default_lang', 'locTable', 'locTableFull', 'full_translation', 'video_translation', 'text_translation', 'abbreviation_languages_table']
+  ps4override = 'lang/ps4_specific.csv'
+  english_us = 'English'
+  default_audio = 'English'
+  default_lang = 'English'
+  locTableFull = [{'file': 'lang/units.csv'}, {'file': 'lang/_common_languages.csv'}]
+  full_translation = [{'lang': 'English'}, {'lang': 'Russian'}, {'lang': 'French'}, {'lang': 'Italian'}, {'lang': 'German'}, {'lang': 'Spanish'}, {'lang': 'Japanese'}, {'lang': 'Polish'}, {'lang': 'Czech'}, {'lang': 'Turkish'}, {'lang': 'Vietnamese'}, {'ps4': [{'lang': 'English'}, {'lang': 'Russian'}, {'lang': 'Polish'}, {'lang': 'French'}, {'lang': 'German'}, {'lang': 'Italian'}, {'lang': 'Spanish'}, {'lang': 'Portuguese'}]}]
+  video_translation = [{'lang': 'English'}, {'lang': 'Russian'}, {'lang': 'French'}, {'lang': 'Italian'}, {'lang': 'German'}, {'lang': 'Spanish'}, {'lang': 'Japanese'}, {'ps4': [{'lang': 'English'}, {'lang': 'Russian'}, {'lang': 'French'}, {'lang': 'German'}, {'lang': 'Italian'}, {'lang': 'Spanish'}]}]
+  text_translation = [{'lang': 'English'}, {'lang': 'Russian'}, {'lang': 'French'}, {'lang': 'Italian'}, {'lang': 'German'}, {'lang': 'Spanish'}, {'lang': 'Polish'}, {'lang': 'Czech'}, {'lang': 'Turkish'}, {'lang': 'Chinese'}, {'lang': 'TChinese'}, {'lang': 'HChinese'}, {'lang': 'Japanese'}, {'lang': 'Portuguese'}, {'lang': 'Vietnamese'}, {'ps4': [{'lang': 'English'}, {'lang': 'Russian'}, {'lang': 'French'}, {'lang': 'German'}, {'lang': 'Italian'}, {'lang': 'Spanish'}, {'lang': 'Portuguese'}, {'lang': 'Polish'}]}]
+  abbreviation_languages_table = {'ps4': {'en': 'English', 'ru': 'Russian', 'de': 'German', 'fr': 'French', 'it': 'Italian', 'es': 'Spanish', 'pl': 'Polish', 'pt': 'Portuguese'}}
+
+locTable entries: 58
+first entry: {'file': 'lang/controls.csv'}
+
+=== ui.csv first 1200 bytes ===
+"<ID|readonly|noverify>";"<English>";"<French>";"<Italian>";"<German>";"<Spanish>";"<Russian>";"<Polish>";"<Czech>";"<Turkish>";"<Chinese>";"<Japanese>";"<Portuguese>";"<Vietnamese>";"<TChinese>";"<HChinese>";"<Comments>";"<max_chars>"
+"HUD_SCREENSHOT_LINK";"warthunder.com";"warthunder.com";"warthunder.com";"warthunder.com/de";"warthunder.com";"warthunder.ru";"warthunder.com/pl";"warthunder.com";"warthunder.com";"warthunder.com";"warthunder.com";"warthunder.com";"wt.gate.vn";"warthunder.com";"warthunder.com";;
+"HUD_STALL";;;;;;;;;;;;;;;;;
+"HUD_CRIT_ALT";"PULL UP!";"TIREZ!";"CABRA!";"HOCHZIEHEN!";"¡TIRA DEL ELEVADOR HACIA ARRIBA!";"ОПАСНАЯ ВЫСОТА!";"WZNOŚ SIĘ!";"Přitáhněte";"KENARA ÇEK!";"快\t拉\t起\t机\t头\t！";"上昇しろ！";"LEVANTE!";"BAY LÊN!";"快拉起機頭！";"快拉起机头！";;
+"HUD_CRIT_SPEED";"CRITICAL SPEED, PUSH NOSE DOWN!";"VITESSE CRITIQUE, DESCENDRE LE NEZ!";"VELOCITÀ CRITICA! SPINGI IL MUSO GIÙ!";"GESCHWINDIGKEIT KRITISCH, NASE RUNTER!";"¡VELOCIDAD CRÍTICA, EMPUJA EL MORRO HACIA ABAJO!";"ОПАСНО МАЛАЯ СКОРОСТЬ!";"PRĘDKOŚĆ KRYTYCZNA, POPCHNIJ NOS W DÓŁ!";"Pádová rychlost, skloňte příď";"AŞIRI HI
+
+=== _common_languages.csv full ===
+"<ID|readonly|noverify>";"<English>";"<French>";"<Italian>";"<German>";"<Spanish>";"<Russian>";"<Polish>";"<Czech>";"<Turkish>";"<Chinese>";"<Japanese>";"<Portuguese>";"<Vietnamese>";"<TChinese>";"<HChinese>";"<Comments>";"<max_chars>"
+"activityFeed/purchase_unit";"{player} has purchased {unitName} of {rank} rank ({country}).";"{player} a acheté {unitName} de {rank} ({country}).";"{player} ha acquistato {unitName} dell'era {rank} ({country}).";"{player} erwarb {unitName} des Rangs {rank} von ({country}).";"{player} ha comprado {unitName} de era {rank} ({country}).";"{player} приобрёл {unitName}, {rank} ранга ({country}).";"{player} kupił {unitName} z {rank} ery ({country}).";"{player} has purchased {unitName} of {rank} rank ({country}).";"{player} has purchased {unitName} of {rank} rank ({country}).";"{player} \t已\t购\t入\t{country}\t的\t {rank} \t级\t载\t具\t {unitName}";"{player} has purchased {unitName} of {rank} rank ({country}).";"{player} has purchased {unitName} of {rank} era ({country}).";"{player} đã mua {unitName} của {rank} trong ({country}).";"{player} has purchased {unitName} of {rank} rank ({country}).";"{player} has purchased {unitName} of {rank} rank ({country}).";"don't translate content of {}";
+"activityFeed/purchase_unit/condensed";"{player} has purchased {count} units of vehicles.";"{player} a acheté {count} unités de véhicules.";"{player} ha acquistato {count} unità.";"{player} hat {count} unterschiedliche Fahrzeuge erworb

@@ -1,0 +1,46 @@
+[diag] 2026/12/06 周日 12:32:22.22
+--- whoami ---
+
+用户信息
+----------------
+
+用户名                SID                                          
+===================== =============================================
+desktop-vg9q4vf\zqw54 S-1-5-21-595077317-3853253235-1175143375-1001
+Mandatory Label\Medium Mandatory Level    标签   S-1-16-8192                                                                                                                                
+BUILTIN\Administrators                    别名   S-1-5-32-544                                                                                                 只用于拒绝的组                
+BUILTIN\Users                             别名   S-1-5-32-545                                                                                                 必需的组, 启用于默认, 启用的组
+--- netsh rule count ---
+规则名称:                             WT143 LocalKit 3593b025abe5 network-probe.exe
+分组:                                 WT143 LocalKit 3593b025abe5
+规则名称:                             WT143 LocalKit 3593b025abe5 pcnsl.exe
+分组:                                 WT143 LocalKit 3593b025abe5
+规则名称:                             WT143 LocalKit 3593b025abe5 aces-dev.exe
+分组:                                 WT143 LocalKit 3593b025abe5
+规则名称:                             WT143 LocalKit 3593b025abe5 launcher.exe
+分组:                                 WT143 LocalKit 3593b025abe5
+规则名称:                             WT143 LocalKit 3593b025abe5 aces.exe
+分组:                                 WT143 LocalKit 3593b025abe5
+--- netsh one rule ---
+
+规则名称:                             WT143 LocalKit 3593b025abe5 aces.exe
+----------------------------------------------------------------------
+已启用:                               是
+方向:                                 出
+配置文件:                             域,专用,公用
+分组:                                 WT143 LocalKit 3593b025abe5
+本地 IP:                              任何
+远程 IP:                              任何
+协议:                                 任何
+边缘遍历:                             否
+程序:                                 D:\WT143\game\aces.exe
+接口类型:                             任何
+安全:                                 NotRequired
+规则源:                          本地设置
+操作:                                 阻止
+确定。
+
+--- kit check ---
+Could not finish: No rule fully blocks outbound connections for D:\WT143\game\aces.exe, D:\WT143\game\launcher.exe, D:\WT143\game\aces-dev.exe, D:\WT143\game\pcnsl.exe, D:\WT143\kit\WT143-LocalKit\.state\network-probe.exe. Run SETUP-FIREWALL.cmd as administrator.
+Firewall profiles are on. Verifying the block rules...
+--- kit check exit=1 ---
